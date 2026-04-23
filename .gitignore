@@ -1,0 +1,6 @@
+data/
+*.pyc
+__pycache__/
+*.egg-info/
+.pytest_cache/
+gate_distribution.png
